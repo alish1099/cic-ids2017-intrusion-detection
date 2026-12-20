@@ -1,6 +1,10 @@
+data/
 cache/
+*.zip
+*.joblib
+.ipynb_checkpoints/
 __pycache__/
+.venv/
+venv/
+.env
 *.log
-data/cic/*.csv
-ex.py
-mk.py
